@@ -1,0 +1,7 @@
+closet 100 100
+box shelf1 at 0 0 size 30 20
+box shelf2 at 35 0 size 30 20
+box drawer1 at 0 25 size 20 40
+box drawer2 at 25 25 size 20 40
+box cabinet at 100 25 size 45 70
+end
